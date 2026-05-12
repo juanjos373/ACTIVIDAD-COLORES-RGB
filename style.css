@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  transition: background-color 0.2s ease;
+}
+
+.contenedor-principal {
+  width: 400px;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.contenedor-interno {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.color label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.color input {
+  width: 100%;
+}
+
+.color p {
+  margin-top: 8px;
+  font-size: 18px;
+}
